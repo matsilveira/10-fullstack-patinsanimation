@@ -36,7 +36,7 @@
 
   & h1 span {
     display: block;
-    animation: slideUp 4s infinite ease;
+    animation: slideUp 4s 2s infinite ease;
   }
 
   /* buttons */
